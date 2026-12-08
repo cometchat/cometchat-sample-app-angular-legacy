@@ -1,8 +1,13 @@
+> [!CAUTION]
+> **This is the legacy CometChat Angular sample app (UI Kit v4, last release 4.3.9). It is no longer maintained.**
+>
+> The sample app now lives inside the Angular UI Kit repo: **[cometchat/cometchat-uikit-angular → projects/sample-app](https://github.com/cometchat/cometchat-uikit-angular/tree/HEAD/projects/sample-app)** · [Documentation](https://www.cometchat.com/docs/ui-kit/angular/overview) · [Upgrade guide](https://www.cometchat.com/docs/ui-kit/angular/customization/migration-guide)
+
 <p align="center">
   <img alt="CometChat" src="https://assets.cometchat.io/website/images/logos/banner.png">
 </p>
 
-# Angular Sample App by CometChat
+# Angular Sample App by CometChat (Legacy)
 
 This is a reference application showcasing the integration of [CometChat's Angular UI Kit](https://www.cometchat.com/docs/v4/angular-uikit/overview) within an Angular framework. It provides developers with examples of implementing real-time messaging and voice and video calling features in their own Angular-based applications.
 
